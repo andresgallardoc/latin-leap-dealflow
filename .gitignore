@@ -1,0 +1,5 @@
+db/seen.db
+output/
+__pycache__/
+*.pyc
+.DS_Store
